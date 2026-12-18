@@ -3,10 +3,11 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 46;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
+		D7A1F0092F00000000AA0001 /* WSTagsField in Frameworks */ = {isa = PBXBuildFile; productRef = D7A1F0082F00000000AA0001 /* WSTagsField */; };
 		D71BF0A42735A05C00EE1157 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D71BF0A32735A05C00EE1157 /* ContentView.swift */; };
 		D73307521EB3B8DE00FD29B4 /* TableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D73307511EB3B8DE00FD29B4 /* TableViewController.swift */; };
 		D7A1F0052F00000000AA0001 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7A1F0062F00000000AA0001 /* SceneDelegate.swift */; };
@@ -15,47 +16,7 @@
 		D7F33FFB1D2A7378003F0082 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D7F33FF91D2A7378003F0082 /* Main.storyboard */; };
 		D7F33FFD1D2A7378003F0082 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D7F33FFC1D2A7378003F0082 /* Assets.xcassets */; };
 		D7F340001D2A7378003F0082 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D7F33FFE1D2A7378003F0082 /* LaunchScreen.storyboard */; };
-		D7F340101D2A7416003F0082 /* WSTagsField.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D7F3400D1D2A7407003F0082 /* WSTagsField.framework */; };
-		D7F340111D2A7416003F0082 /* WSTagsField.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D7F3400D1D2A7407003F0082 /* WSTagsField.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
-
-/* Begin PBXContainerItemProxy section */
-		D7F3400C1D2A7407003F0082 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = D7F340071D2A7407003F0082 /* WSTagsField.xcodeproj */;
-			proxyType = 2;
-			remoteGlobalIDString = D78C9FEF1D2A6AFD004F4BFF;
-			remoteInfo = WSTagsField;
-		};
-		D7F3400E1D2A7407003F0082 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = D7F340071D2A7407003F0082 /* WSTagsField.xcodeproj */;
-			proxyType = 2;
-			remoteGlobalIDString = D78C9FF91D2A6AFD004F4BFF;
-			remoteInfo = WSTagsFieldTests;
-		};
-		D7F340121D2A7416003F0082 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = D7F340071D2A7407003F0082 /* WSTagsField.xcodeproj */;
-			proxyType = 1;
-			remoteGlobalIDString = D78C9FEE1D2A6AFD004F4BFF;
-			remoteInfo = WSTagsField;
-		};
-/* End PBXContainerItemProxy section */
-
-/* Begin PBXCopyFilesBuildPhase section */
-		D7F340141D2A7416003F0082 /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				D7F340111D2A7416003F0082 /* WSTagsField.framework in Embed Frameworks */,
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		D71BF0A32735A05C00EE1157 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -68,7 +29,6 @@
 		D7F33FFC1D2A7378003F0082 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		D7F33FFF1D2A7378003F0082 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		D7F340011D2A7378003F0082 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		D7F340071D2A7407003F0082 /* WSTagsField.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = WSTagsField.xcodeproj; path = ../WSTagsField.xcodeproj; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -76,7 +36,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D7F340101D2A7416003F0082 /* WSTagsField.framework in Frameworks */,
+				D7A1F0092F00000000AA0001 /* WSTagsField in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -88,7 +48,6 @@
 			children = (
 				D7F33FF41D2A7378003F0082 /* WSTagsFieldExample */,
 				D7F33FF31D2A7378003F0082 /* Products */,
-				D7F340071D2A7407003F0082 /* WSTagsField.xcodeproj */,
 			);
 			sourceTree = "<group>";
 		};
@@ -116,15 +75,6 @@
 			path = WSTagsFieldExample;
 			sourceTree = "<group>";
 		};
-		D7F340081D2A7407003F0082 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				D7F3400D1D2A7407003F0082 /* WSTagsField.framework */,
-				D7F3400F1D2A7407003F0082 /* WSTagsFieldTests.xctest */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -135,15 +85,16 @@
 				D7F33FEE1D2A7378003F0082 /* Sources */,
 				D7F33FEF1D2A7378003F0082 /* Frameworks */,
 				D7F33FF01D2A7378003F0082 /* Resources */,
-				D7F340141D2A7416003F0082 /* Embed Frameworks */,
 				125AC6E91F14CFF600137101 /* Swift Lint */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				D7F340131D2A7416003F0082 /* PBXTargetDependency */,
 			);
 			name = WSTagsFieldExample;
+			packageProductDependencies = (
+				D7A1F0082F00000000AA0001 /* WSTagsField */,
+			);
 			productName = WSTagsFieldExample;
 			productReference = D7F33FF21D2A7378003F0082 /* WSTagsFieldExample.app */;
 			productType = "com.apple.product-type.application";
@@ -173,37 +124,17 @@
 				Base,
 			);
 			mainGroup = D7F33FE91D2A7378003F0082;
+			packageReferences = (
+				D7A1F0072F00000000AA0001 /* XCLocalSwiftPackageReference ".." */,
+			);
 			productRefGroup = D7F33FF31D2A7378003F0082 /* Products */;
 			projectDirPath = "";
-			projectReferences = (
-				{
-					ProductGroup = D7F340081D2A7407003F0082 /* Products */;
-					ProjectRef = D7F340071D2A7407003F0082 /* WSTagsField.xcodeproj */;
-				},
-			);
 			projectRoot = "";
 			targets = (
 				D7F33FF11D2A7378003F0082 /* WSTagsFieldExample */,
 			);
 		};
 /* End PBXProject section */
-
-/* Begin PBXReferenceProxy section */
-		D7F3400D1D2A7407003F0082 /* WSTagsField.framework */ = {
-			isa = PBXReferenceProxy;
-			fileType = wrapper.framework;
-			path = WSTagsField.framework;
-			remoteRef = D7F3400C1D2A7407003F0082 /* PBXContainerItemProxy */;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
-		D7F3400F1D2A7407003F0082 /* WSTagsFieldTests.xctest */ = {
-			isa = PBXReferenceProxy;
-			fileType = wrapper.cfbundle;
-			path = WSTagsFieldTests.xctest;
-			remoteRef = D7F3400E1D2A7407003F0082 /* PBXContainerItemProxy */;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
-/* End PBXReferenceProxy section */
 
 /* Begin PBXResourcesBuildPhase section */
 		D7F33FF01D2A7378003F0082 /* Resources */ = {
@@ -249,14 +180,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXTargetDependency section */
-		D7F340131D2A7416003F0082 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = WSTagsField;
-			targetProxy = D7F340121D2A7416003F0082 /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
 		D7F33FF91D2A7378003F0082 /* Main.storyboard */ = {
@@ -436,6 +359,20 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		D7A1F0072F00000000AA0001 /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D7A1F0082F00000000AA0001 /* WSTagsField */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WSTagsField;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = D7F33FEA1D2A7378003F0082 /* Project object */;
 }

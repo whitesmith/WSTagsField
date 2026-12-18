@@ -30,7 +30,6 @@ import UIKit
 /// The `configure` closure receives the underlying `WSTagsField` and is called when the view is
 /// created and every time SwiftUI updates it, so it can depend on SwiftUI state (e.g. `readOnly`).
 /// Event callbacks (`onDidAddTag`, `onDidRemoveTag`, `onDidChangeText`, ...) set in it are still called.
-@available(iOS 13.0, *)
 public struct WSTagsFieldView: UIViewRepresentable {
 
     public typealias Configuration = (WSTagsField) -> Void

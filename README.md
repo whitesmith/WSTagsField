@@ -1,9 +1,7 @@
 # WSTagsField
 
-[![Carthage Compatible](https://img.shields.io/badge/Carthage-compatible-4BC51D.svg)](https://github.com/Carthage/Carthage)
 [![SwiftPM Compatible](https://img.shields.io/badge/SwiftPM-Compatible-brightgreen.svg)](https://swift.org/package-manager/)
-[![CocoaPods Compatible](https://img.shields.io/cocoapods/v/WSTagsField.svg)](https://cocoapods.org/pods/WSTagsField)
-[![Swift 5.1](https://img.shields.io/badge/Swift-5.1-orange.svg?style=flat)](https://developer.apple.com/swift/)
+[![Swift 5.9](https://img.shields.io/badge/Swift-5.9-orange.svg?style=flat)](https://developer.apple.com/swift/)
 [![Platforms iOS](https://img.shields.io/badge/Platforms-iOS-lightgray.svg?style=flat)](http://www.apple.com/ios/)
 [![Build Status](https://app.bitrise.io/app/059bc89743c769dc/status.svg?token=Wu0zdJtTsCQlVFSG1XuGIw&branch=master)]()
 [![License MIT](https://img.shields.io/badge/License-MIT-lightgrey.svg?style=flat)](https://opensource.org/licenses/MIT)
@@ -63,7 +61,7 @@ print("List of Tags Strings:", tagsField.tags.map({$0.text}))
 
 ### SwiftUI
 
-`WSTagsFieldView` wraps `WSTagsField` for SwiftUI (iOS 13+). The tags, and optionally the text being typed, are kept in sync with bindings in both directions. The field fills the available width and grows to fit its tags.
+`WSTagsFieldView` wraps `WSTagsField` for SwiftUI. The tags, and optionally the text being typed, are kept in sync with bindings in both directions. The field fills the available width and grows to fit its tags.
 
 ``` swift
 struct ContentView: View {
@@ -90,47 +88,22 @@ The `tags` binding can also be a `Binding<[WSTag]>`. Tags rejected by the field 
 
 ## Installation
 
-#### <img src="https://cloud.githubusercontent.com/assets/432536/5252404/443d64f4-7952-11e4-9d26-fc5cc664cb61.png" width="24" height="24"> [Carthage]
+WSTagsField is distributed with the [Swift Package Manager](https://swift.org/package-manager/) only. CocoaPods and Carthage are no longer supported.
 
-[Carthage]: https://github.com/Carthage/Carthage
+In Xcode, go to _"File" > "Add Package Dependencies..."_ and use this repository: `https://github.com/whitesmith/WSTagsField`.
 
-To install it, simply add the following line to your **Cartfile**:
+Or add it to the dependencies of your `Package.swift`:
 
-```ruby
-github "whitesmith/WSTagsField"
+```swift
+dependencies: [
+    .package(url: "https://github.com/whitesmith/WSTagsField.git", from: "6.0.0")
+]
 ```
-
-Then run `carthage update`.
-
-Follow the current instructions in [Carthage's README][carthage-installation]
-for up to date installation instructions.
-
-[carthage-installation]: https://github.com/Carthage/Carthage#adding-frameworks-to-an-application
-
-#### <img src="https://raw.githubusercontent.com/ricardopereira/resources/master/img/cocoapods.png" width="24" height="24"> [CocoaPods]
-
-[CocoaPods]: http://cocoapods.org
-
-To install it, simply add the following line to your **Podfile**:
-
-```ruby
-pod "WSTagsField"
-```
-
-Then run `pod install` with CocoaPods 1.8.0 or newer.
-
-### Swift Package Manager
-
-Using **Xcode 11**, just go to _"File" > "Swift Packages" > "Add Package Dependency..."_ and use this repository: `https://github.com/whitesmith/WSTagsField`.
-
-### Manually
-
-Download all the source files and drop them into your project.
 
 ## Requirements
 
-* iOS 9.0+
-* Xcode 11 (Swift 5.1)
+* iOS 15.0+
+* Xcode 15+ (Swift 5.9)
 
 # Contributing
 

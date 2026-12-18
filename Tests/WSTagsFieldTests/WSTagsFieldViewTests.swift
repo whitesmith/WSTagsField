@@ -9,7 +9,6 @@ import XCTest
 import SwiftUI
 @testable import WSTagsField
 
-@available(iOS 13.0, *)
 private final class Model: ObservableObject {
     @Published var tags: [String] = []
     @Published var text = ""
@@ -17,7 +16,6 @@ private final class Model: ObservableObject {
     var addedTags: [String] = []
 }
 
-@available(iOS 13.0, *)
 private struct Host: View {
     @ObservedObject var model: Model
 
@@ -32,7 +30,6 @@ private struct Host: View {
     }
 }
 
-@available(iOS 13.0, *)
 class WSTagsFieldViewTests: XCTestCase {
 
     private var window: UIWindow!
