@@ -7,6 +7,7 @@
 //
 
 import UIKit
+import SwiftUI
 import WSTagsField
 
 class ViewController: UIViewController {
@@ -94,6 +95,10 @@ class ViewController: UIViewController {
 
     @IBAction func touchTableView(_ sender: UIButton) {
         present(UINavigationController(rootViewController: TableViewController()), animated: true, completion: nil)
+    }
+
+    @IBAction func touchSwiftUITest(_ sender: Any) {
+        present(UINavigationController(rootViewController: UIHostingController(rootView: ContentView())), animated: true, completion: nil)
     }
 
 }

@@ -290,7 +290,8 @@ open class WSTagsField: UIScrollView {
     }
 
     open override func sizeThatFits(_ size: CGSize) -> CGSize {
-        return .init(width: size.width, height: calculateContentHeight(layoutWidth: size.width) + contentInset.top + contentInset.bottom)
+        return .init(width: size.width,
+                     height: min(maxHeight, maxHeightBasedOnNumberOfLines, calculateContentHeight(layoutWidth: size.width) + contentInset.top + contentInset.bottom))
     }
     
     open var suggestions = [String]()

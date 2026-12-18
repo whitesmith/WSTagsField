@@ -61,6 +61,33 @@ tagsField.onValidateTag = { tag, tags in
 print("List of Tags Strings:", tagsField.tags.map({$0.text}))
 ```
 
+### SwiftUI
+
+`WSTagsFieldView` wraps `WSTagsField` for SwiftUI (iOS 13+). The tags, and optionally the text being typed, are kept in sync with bindings in both directions. The field fills the available width and grows to fit its tags.
+
+``` swift
+struct ContentView: View {
+    @State private var tags = ["SwiftUI", "UIKit"]
+    @State private var text = ""
+    @State private var readOnly = false
+
+    var body: some View {
+        WSTagsFieldView(tags: $tags, text: $text) { field in
+            // Customise the underlying `WSTagsField`.
+            // Called on creation and on every SwiftUI update, so it can depend on state.
+            field.placeholder = "Enter a tag"
+            field.acceptTagOption = [.return, .comma]
+            field.readOnly = readOnly
+            field.onDidAddTag = { _, tag in
+                print("DidAddTag", tag.text)
+            }
+        }
+    }
+}
+```
+
+The `tags` binding can also be a `Binding<[WSTag]>`. Tags rejected by the field (duplicates or `onValidateTag`) are removed from the binding.
+
 ## Installation
 
 #### <img src="https://cloud.githubusercontent.com/assets/432536/5252404/443d64f4-7952-11e4-9d26-fc5cc664cb61.png" width="24" height="24"> [Carthage]
